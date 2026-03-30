@@ -1,7 +1,9 @@
 <?xml version = "1.0" encoding = "utf-8"?>
 
 <!--Error1-->
-<NationalPark xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="NationalParks.xsd">
+<NationalPark xmlns="https://tnguy293-hub.github.io/national-parks-xml"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="https://tnguy293-hub.github.io/national-parks-xml https://tnguy293-hub.github.io/national-parks-xml/NationalParks.xsd">
 
 <!--Error2-->
 <NationalPark Rating="4.9">

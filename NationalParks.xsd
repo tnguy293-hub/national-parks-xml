@@ -1,6 +1,10 @@
 <?xml version = "1.0" encoding = "utf-8"?>
 
-<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns="https://tnguy293-hub.github.io/national-parks-xml"
+           targetNamespace="https://tnguy293-hub.github.io/national-parks-xml"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
 <!--root-->
 <xs:element name="NationalParks">
     <xs:complexType>
